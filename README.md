@@ -1,16 +1,227 @@
-## Hi there 👋
 
-<!--
-**Swetha-S107/Swetha-S107** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16002B,50:6A0DAD,100:FF69B4&height=220&section=header&text=Hey%20there,%20I'm%20Swetha&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Turning%20Ideas%20into%20Digital%20Experiences&descAlignY=60&descSize=17" width="100%" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF69B4&center=true&vCenter=true&width=600&lines=Python+Developer;Web+Development+Enthusiast;B.Tech+IT+Graduate;Always+Learning+Something+New" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/B.Tech-Information%20Technology-6A0DAD?style=for-the-badge&logo=graduation-cap&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-Developer-FF69B4?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Always-Learning-6A0DAD?style=for-the-badge&logo=bookstack&logoColor=white"/>
+
+</div>
+
+---
+
+## 🌸 About Me
+
+<img align="right" width="35%" src="https://media.giphy.com/media/8JTFsZmnTR1Rs1JFVP/giphy.gif" alt="Girl coding animation"/>
+
+- 👩‍💻 B.Tech Information Technology Graduate (2026)
+- 🎓 Dhanalakshmi Srinivasan College of Engineering and Technology
+- 💜 Interested in Python Development and Web Development
+- 🌱 Currently improving my programming and problem-solving skills
+- 🚀 Building projects and learning through practice
+- ✨ Interested in AI-assisted development
+
+<br clear="right"/>
+
+---
+
+## 💻 Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/SQL-6A0DAD?style=for-the-badge&logo=mysql&logoColor=white"/>
+
+</div>
+
+---
+
+## 🛠️ Tools I Use
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github,firebase,vercel&theme=dark" />
+
+</div>
+
+---
+
+## 📚 Skills
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Python-6A0DAD?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-FF69B4?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-6A0DAD?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-FF69B4?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-6A0DAD?style=for-the-badge&logo=javascript&logoColor=white"/>
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛍️ SWES COLLECTIONS
+
+<a href="https://swes-collections.vercel.app/">
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:6A0DAD,100:FF69B4&height=100&section=header&text=SWES%20COLLECTIONS&fontSize=22&fontColor=FFFFFF" width="100%"/>
+</a>
+
+A girls accessories e-commerce website with product browsing, cart, wishlist, authentication and order management.
+
+**Tech Stack**
+
+<img src="https://img.shields.io/badge/React-6A0DAD?style=flat&logo=react&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-FF69B4?style=flat&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-6A0DAD?style=flat&logo=firebase&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vercel-FF69B4?style=flat&logo=vercel&logoColor=white"/>
+
+[🌐 Visit Live Website](https://swes-collections.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 STUDENT PORTAL
+
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:FF69B4,100:6A0DAD&height=100&section=header&text=STUDENT%20PORTAL&fontSize=22&fontColor=FFFFFF" width="100%"/>
+
+A student management project designed to simplify student-related information and management.
+
+**Tagline**
+
+*Manage Students. Simplify Success.*
+
+**Focus Areas**
+
+- Student management
+- Organized information
+- Simple user experience
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🎮 JOYFUL GAMING
+
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:6A0DAD,100:FF69B4&height=100&section=header&text=JOYFUL%20GAMING&fontSize=22&fontColor=FFFFFF" width="100%"/>
+
+An interactive gaming website concept focused on creating a fun gaming experience with friends.
+
+**Focus Areas**
+
+- Interactive design
+- Gaming experience
+- Creative animations
+- User engagement
+
+</td>
+<td width="50%" valign="top">
+
+### ✨ UPCOMING PROJECTS
+
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:FF69B4,100:6A0DAD&height=100&section=header&text=COMING%20SOON&fontSize=22&fontColor=FFFFFF" width="100%"/>
+
+Always exploring new ideas and working towards building more interesting projects.
+
+**What's Next?**
+
+- Learning new technologies
+- Improving coding skills
+- Building creative projects
+- Exploring new possibilities
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## 🌌 Explore My GitHub Universe
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/HELLO-WELCOME%20TO%20MY%20GITHUB-6A0DAD?style=for-the-badge&labelColor=16002B"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/VISIT-MY%20PROFILE-FF69B4?style=for-the-badge&logo=github&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/EXPLORE-PROJECTS-6A0DAD?style=for-the-badge&logo=github&logoColor=white"/>
+
+<br/><br/>
+
+### 💜 CODE • CREATE • GROW
+
+*A little space where I turn ideas into projects.*
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Swetha-S107&show_icons=true&theme=midnight-purple&hide_border=true&title_color=FF69B4&icon_color=FF69B4&text_color=FFFFFF&bg_color=16002B" height="165"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Swetha-S107&theme=midnight-purple&hide_border=true&ring=FF69B4&fire=FF69B4&currStreakLabel=FF69B4" height="165"/>
+
+<br/>
+
+<img src="https://img.shields.io/github/followers/Swetha-S107?label=Followers&style=for-the-badge&color=6A0DAD"/>
+<img src="https://img.shields.io/github/stars/Swetha-S107?label=Total%20Stars&style=for-the-badge&color=FF69B4"/>
+
+</div>
+
+---
+
+## 💌 Let's Connect
+
+<div align="center">
+
+<a href="mailto:swethas07dev@gmail.com">
+<img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/swetha-s07/">
+<img src="https://img.shields.io/badge/LinkedIn-6A0DAD?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Swetha-S107">
+<img src="https://img.shields.io/badge/GitHub-FF69B4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### 💜 Let's Connect • Collaborate • Create!
+
+*Thank you for visiting my GitHub profile!*
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16002B,50:6A0DAD,100:FF69B4&height=120&section=footer"/>
+
+</div>
