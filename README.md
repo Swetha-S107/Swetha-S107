@@ -17,7 +17,7 @@
 
 ## 🌸 About Me
 
-<img align="right" width="35%" src="https://media.giphy.com/media/8JTFsZmnTR1Rs1JFVP/giphy.gif" alt="Girl coding animation"/>
+<img align="right" width="35%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Person coding animation"/>
 
 - 👩‍💻 B.Tech Information Technology Graduate (2026)
 - 🎓 Dhanalakshmi Srinivasan College of Engineering and Technology
