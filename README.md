@@ -58,11 +58,7 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-6A0DAD?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-FF69B4?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-6A0DAD?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-FF69B4?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-6A0DAD?style=for-the-badge&logo=javascript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-6A0DAD?style=for-the-badge&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/SQL-FF69B4?style=for-the-badge&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/HTML5-6A0DAD?style=for-the-badge&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS3-FF69B4?style=for-the-badge&logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-6A0DAD?style=for-the-badge&logo=javascript&logoColor=white"/>
 
 </div>
 
@@ -86,10 +82,7 @@ A girls accessories e-commerce website with product browsing, cart, wishlist, au
 
 **Tech Stack**
 
-<img src="https://img.shields.io/badge/React-6A0DAD?style=flat&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-FF69B4?style=flat&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Firebase-6A0DAD?style=flat&logo=firebase&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-FF69B4?style=flat&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-6A0DAD?style=flat&logo=react&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-FF69B4?style=flat&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Firebase-6A0DAD?style=flat&logo=firebase&logoColor=white"/> <img src="https://img.shields.io/badge/Vercel-FF69B4?style=flat&logo=vercel&logoColor=white"/>
 
 [🌐 Visit Live Website](https://swes-collections.vercel.app/)
 
@@ -118,18 +111,22 @@ A student management project designed to simplify student-related information an
 <tr>
 <td width="50%" valign="top">
 
-### 🎮 JOYFUL GAMING
+### 🎮 WEEKEND GAMING CAFE
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:6A0DAD,100:FF69B4&height=100&section=header&text=JOYFUL%20GAMING&fontSize=22&fontColor=FFFFFF" width="100%"/>
+<a href="https://github.com/Swetha-S107/weekend-gaming-cafe">
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:6A0DAD,100:FF69B4&height=100&section=header&text=WEEKEND%20GAMING%20CAFE&fontSize=20&fontColor=FFFFFF" width="100%"/>
+</a>
 
-An interactive gaming website concept focused on creating a fun gaming experience with friends.
+An interactive AI-powered gaming cafe website designed to bring friends together through exciting gaming experiences.
 
 **Focus Areas**
 
-- Interactive design
-- Gaming experience
+- Interactive gaming experience
+- AI-powered features
+- Modern responsive design
 - Creative animations
-- User engagement
+
+[💻 View GitHub Repository](https://github.com/Swetha-S107/weekend-gaming-cafe)
 
 </td>
 <td width="50%" valign="top">
