@@ -160,13 +160,9 @@ Always exploring new ideas and working towards building more interesting project
 
 <br/><br/>
 
-<a href="https://github.com/Swetha-S107">
-<img src="https://img.shields.io/badge/VISIT-MY%20PROFILE-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Visit My GitHub Profile"/>
-</a>
+[![Visit My Profile](https://img.shields.io/badge/VISIT-MY%20PROFILE-FF69B4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Swetha-S107)
 
-<a href="https://github.com/Swetha-S107?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-PROJECTS-6A0DAD?style=for-the-badge&logo=github&logoColor=white" alt="Explore My Projects"/>
-</a>
+[![Explore Projects](https://img.shields.io/badge/EXPLORE-PROJECTS-6A0DAD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Swetha-S107?tab=repositories)
 
 <br/><br/>
 
@@ -182,14 +178,15 @@ Always exploring new ideas and working towards building more interesting project
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Swetha-S107&show_icons=true&theme=midnight-purple&hide_border=true&title_color=FF69B4&icon_color=FF69B4&text_color=FFFFFF&bg_color=16002B" height="165"/>
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Swetha-S107&show_icons=true&theme=midnight-purple&hide_border=true&title_color=FF69B4&icon_color=FF69B4&text_color=FFFFFF&bg_color=16002B)](https://github.com/Swetha-S107)
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Swetha-S107&theme=midnight-purple&hide_border=true&ring=FF69B4&fire=FF69B4&currStreakLabel=FF69B4" height="165"/>
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Swetha-S107&theme=midnight-purple&hide_border=true&ring=FF69B4&fire=FF69B4&currStreakLabel=FF69B4)](https://github.com/Swetha-S107)
 
-<br/>
+<br/><br/>
 
-<img src="https://img.shields.io/github/followers/Swetha-S107?label=Followers&style=for-the-badge&color=6A0DAD"/>
-<img src="https://img.shields.io/github/stars/Swetha-S107?label=Total%20Stars&style=for-the-badge&color=FF69B4"/>
+[![Followers](https://img.shields.io/github/followers/Swetha-S107?label=Followers&style=for-the-badge&color=6A0DAD)](https://github.com/Swetha-S107?tab=followers)
+
+[![Total Stars](https://img.shields.io/github/stars/Swetha-S107?label=Total%20Stars&style=for-the-badge&color=FF69B4)](https://github.com/Swetha-S107?tab=repositories)
 
 </div>
 
