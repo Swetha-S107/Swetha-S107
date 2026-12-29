@@ -160,9 +160,13 @@ Always exploring new ideas and working towards building more interesting project
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/VISIT-MY%20PROFILE-FF69B4?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/Swetha-S107">
+<img src="https://img.shields.io/badge/VISIT-MY%20PROFILE-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Visit My GitHub Profile"/>
+</a>
 
-<img src="https://img.shields.io/badge/EXPLORE-PROJECTS-6A0DAD?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/Swetha-S107?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE-PROJECTS-6A0DAD?style=for-the-badge&logo=github&logoColor=white" alt="Explore My Projects"/>
+</a>
 
 <br/><br/>
 
