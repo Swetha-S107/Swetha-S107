@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16002B,50:6A0DAD,100:FF69B4&height=220&section=header&text=Hey%20there,%20I'm%20Swetha&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Turning%20Ideas%20into%20Digital%20Experiences&descAlignY=60&descSize=17" width="100%" />
@@ -57,7 +58,11 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-6A0DAD?style=for-the-badge&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/SQL-FF69B4?style=for-the-badge&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/HTML5-6A0DAD?style=for-the-badge&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS3-FF69B4?style=for-the-badge&logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-6A0DAD?style=for-the-badge&logo=javascript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-6A0DAD?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-FF69B4?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-6A0DAD?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-FF69B4?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-6A0DAD?style=for-the-badge&logo=javascript&logoColor=white"/>
 
 </div>
 
@@ -81,7 +86,10 @@ A girls accessories e-commerce website with product browsing, cart, wishlist, au
 
 **Tech Stack**
 
-<img src="https://img.shields.io/badge/React-6A0DAD?style=flat&logo=react&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-FF69B4?style=flat&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Firebase-6A0DAD?style=flat&logo=firebase&logoColor=white"/> <img src="https://img.shields.io/badge/Vercel-FF69B4?style=flat&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-6A0DAD?style=flat&logo=react&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-FF69B4?style=flat&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-6A0DAD?style=flat&logo=firebase&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vercel-FF69B4?style=flat&logo=vercel&logoColor=white"/>
 
 [🌐 Visit Live Website](https://swes-collections.vercel.app/)
 
@@ -116,7 +124,7 @@ A student management project designed to simplify student-related information an
 <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:6A0DAD,100:FF69B4&height=100&section=header&text=WEEKEND%20GAMING%20CAFE&fontSize=20&fontColor=FFFFFF" width="100%"/>
 </a>
 
-An interactive AI-powered gaming cafe website designed to bring friends together through exciting gaming experiences.
+An interactive gaming cafe website designed to bring friends together through exciting gaming experiences.
 
 **Focus Areas**
 
@@ -177,9 +185,13 @@ Always exploring new ideas and working towards building more interesting project
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Swetha-S107&show_icons=true&theme=midnight-purple&hide_border=true&title_color=FF69B4&icon_color=FF69B4&text_color=FFFFFF&bg_color=16002B)](https://github.com/Swetha-S107)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Swetha-S107&theme=midnight_purple" width="49%" alt="GitHub Statistics"/>
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Swetha-S107&theme=midnight-purple&hide_border=true&ring=FF69B4&fire=FF69B4&currStreakLabel=FF69B4)](https://github.com/Swetha-S107)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Swetha-S107&theme=midnight-purple&hide_border=true&ring=FF69B4&fire=FF69B4&currStreakLabel=FF69B4" width="49%" alt="GitHub Streak"/>
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Swetha-S107&theme=midnight_purple" width="95%" alt="GitHub Profile Details"/>
 
 <br/><br/>
 
@@ -199,7 +211,7 @@ Always exploring new ideas and working towards building more interesting project
 <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/in/swetha-s07/">\
+<a href="https://www.linkedin.com/in/swetha-s07/">
 <img src="https://img.shields.io/badge/LinkedIn-6A0DAD?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
@@ -219,6 +231,6 @@ Always exploring new ideas and working towards building more interesting project
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16002B,50:6A0DAD,100:FF69B4&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16002B,50:6A0DAD,100:FF69B4&height=120&section=footer" width="100%"/>
 
-</div>\
+</div>
